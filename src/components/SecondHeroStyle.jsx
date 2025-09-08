@@ -6,20 +6,19 @@ export const SecondHero_holder = styled.div `
      display: flex;
      justify-content: center;
      background-color: white;
-     padding-bottom: 160px;
+    
      `
 export const SecondHero_holder_wrapper = styled.div `
      .container{
       width: 95vw;
-     height: 140vh;
+     height: 100vh;
      display: flex;
      background-color: white;
-     margin-top: 100px;
-     gap: 30px;
+      gap: 30px;
      
      .secondhero_img_left{
         width: 35%;
-        height: 100%;
+        height: 90%;
         background-color: white;
         img{
         width: 100%;
@@ -31,7 +30,7 @@ export const SecondHero_holder_wrapper = styled.div `
         display: flex;
         flex-direction: column;
         width: 70%;
-        height: 100%;
+        height: 60%;
         gap: 50px;
         background: #ffffff;
         margin-top: 100px;
@@ -96,7 +95,7 @@ export const SecondHero_holder_wrapper = styled.div `
          width: 100%;
          display: flex;
          margin-top: 0%;
-         height: 100vh;
+         height: 100%;
         flex-direction: column;
          .secondhero_img_left{
             display: none;
@@ -106,6 +105,7 @@ export const SecondHero_holder_wrapper = styled.div `
             flex-direction: column;
             align-items: center;
             width: 100%;
+          
             .features_holder{
                display: flex;
                flex-direction: column;

@@ -33,6 +33,7 @@ export const ReviewSection_holder = styled.div `
             height: 100%;
             background-color: inherit;
             gap: 15px;
+           
             .card{
                 display: flex;
                 flex-direction: column;
@@ -89,6 +90,7 @@ export const ReviewSection_holder = styled.div `
                 display: none;
             }
     }
+    
     @media screen and (max-width: 480px) {
         .ReviewSection_conatiner{
             width: 100%;

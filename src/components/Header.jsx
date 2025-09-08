@@ -1,7 +1,9 @@
 import React from 'react'
 import styled from 'styled-components'
 import { BiMenu } from "react-icons/bi";
+import { useState } from 'react';
 const Header = () => {
+  const [show, setShow] = useState(false)
   return (
     <div>
        <Header_holder >
@@ -11,7 +13,7 @@ const Header = () => {
               <img src="https://preview.colorlib.com/theme/appco/assets/img/logo/logo.png" alt="" />
            </div>
              <ul>
-              <li>Home</li>
+              <li className='active'>Home</li>
               <li>Feature</li>
               <li>Services</li>
               <li>Pricing</li>
@@ -19,12 +21,29 @@ const Header = () => {
               <li>Contact</li>
              </ul>
           </div>
-          <nav className='manu'>
+          
+        
+          <nav className='manu' onClick={()=>setShow(!show)}>
               <div>
-                <p>MENU</p>
+                <p >MENU</p>
                 <BiMenu className='icon'/>
               </div>
           </nav>
+           {
+            show &&(
+          
+          <nav className='manu_dropDown'>
+             
+                <p>Home</p>
+                <p>Feature</p>
+                <p>Services</p>
+                <p>Pricing</p>
+                <p>Pages +</p>
+                <p>Contact</p>
+               
+          </nav>
+         )}
+         
         </Header_holder_wrapper>
         </Header_holder> 
 
@@ -40,12 +59,13 @@ export const Header_holder = styled.div `
     display: flex;
     justify-content: center;
     position: fixed;
+    z-index: 5;
 
  `;
 export const Header_holder_wrapper = styled.div `
 .manu{
   display: none;
-  background-color: gray ;
+  background-color: #494848;
   width: 100vw;
   height: 8vh;
   justify-content: end;
@@ -67,6 +87,28 @@ export const Header_holder_wrapper = styled.div `
       font-weight: bold;
     }
    }
+}
+.manu_dropDown{
+  width: 100%;
+  max-width: 100%;
+  background-color: #494848;
+  height: 48vh;
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+  padding-left: 40px;
+  justify-content: center;
+  display: none;
+  p{
+    font-size: 15px;
+    color: white;
+    cursor: pointer;
+    padding: 10px;
+    border-radius: 10px;
+
+  }p:hover{
+     background-color: darkgrey;
+  }
 }
    .container{
     width: 87vw;
@@ -105,11 +147,19 @@ export const Header_holder_wrapper = styled.div `
           border-bottom: 2px solid;
           
         }
+        .active{
+          
+           border-bottom: 2px solid;
+        }
      
     }
   }
 
  @media screen and (max-width:480px) {
+  .manu_dropDown{
+    display: flex;
+    width: 100%;
+  }
   .manu{
     display: flex;
     width: 100vw;

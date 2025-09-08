@@ -17,7 +17,7 @@ export const Help_Section_Third_holder_wrapper = styled.div `
    justify-content: center;
    flex-direction: column;
    align-items: center;
-   margin-top: 150px;
+   margin-top: 50px;
    h1{
       color: #2B044D;
       font-size: 60px;
